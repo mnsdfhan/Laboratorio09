@@ -1,0 +1,43 @@
+.caja_contenedora{
+    display:flex;
+    flex-direction: column ;
+    background-color: rgb(75, 75, 75);
+    border: 4px solid rgb(50, 50, 50);
+    gap: 25px;
+    padding: 10px;
+}
+.caja1{
+    flex: 1;
+    border: 2px solid rgb(200, 50, 50);
+    background-color: rgb(225, 75, 75);
+    padding: 30px;
+    justify-content: space-around;
+}
+.caja2{
+    flex: 1;
+    border: 2px solid rgb(220, 155, 35);
+    background-color: rgb(250, 180, 60);
+    padding: 30px;
+    justify-content: space-around;
+}
+.caja3{
+    flex: 1;
+    border: 2px solid rgb(80, 195, 40);
+    background-color: rgb(105, 210, 65);
+    padding: 30px;
+    justify-content: space-around;
+}
+.caja4{
+    flex: 1;
+    border: 2px solid rgb(50, 110, 195);
+    background-color: rgb(75, 135, 220);
+    padding: 30px;
+    justify-content: space-around;
+}
+.caja5{
+    flex: 1;
+    border: 2px solid rgb(195, 55, 195);
+    background-color: rgb(220, 80, 220);
+    padding: 30px;
+    justify-content: space-around;
+}

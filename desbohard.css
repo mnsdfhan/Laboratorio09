@@ -1,0 +1,33 @@
+.principal{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+.sidebar{
+    display: flex;
+    gap: 20px;
+}
+.contenido{
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+    margin: 30px;
+    border: 6px solid rgb(0, 0, 0);
+    font-size: 50px;
+}
+.sb0{
+    background-color: rgb(21, 24, 37);
+    color: white;
+    padding: 30px;
+    margin: 30px;
+    font-size: 40px;
+    box-shadow: 5px 5px 5px  rgba(16, 16, 16, 0.386);
+}
+.sb1{
+    background-color: rgb(175, 175, 175);
+    color: rgb(22, 22, 42);
+    padding: 30px;
+    margin: 30px;
+    font-size: 40px;
+    box-shadow: 5px 5px 5px  rgba(16, 16, 16, 0.386);
+}

@@ -1,0 +1,28 @@
+.con1{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+}
+.manzana{
+    padding: 20px;
+    margin: 20px;
+    border: 6px solid rgb(176, 43, 43);
+    box-sizing: border-box;
+}
+.naranja{
+    padding: 20px;
+    margin: 20px;
+    border: 6px solid rgb(226, 144, 51);
+    box-sizing: border-box;
+}
+.pera{
+    padding: 20px;
+    margin: 20px;
+    border: 6px solid rgb(112, 214, 108);
+    box-sizing: border-box;
+}
+.piña{
+    padding: 20px;
+    margin: 20px;
+    border: 6px solid rgb(122, 96, 50);
+    box-sizing: border-box;
+}
